@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import heroArt from '../assets/image.png';
 import { API_BASE_URL } from '../config.js';
-//need a add a feature to show the file fetched type
+//need a add a feature to show the file fetched typ
 export default function Home() {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
